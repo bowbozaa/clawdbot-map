@@ -1,0 +1,389 @@
+{
+  "meta": {
+    "title": "LIVE TOPOLOGY",
+    "version": "4.0",
+    "updated": "2026-06-14",
+    "author": "MOSSES x FRIDAY"
+  },
+  "layers": {
+    "center": { "color": "#f57c00", "label": "Commander" },
+    "agent":  { "color": "#f57c00", "label": "AI Agents" },
+    "mcp":    { "color": "#00ffd1", "label": "MCP Gateway" },
+    "infra":  { "color": "#4ec6c6", "label": "Infrastructure" },
+    "touch":  { "color": "#00ffd1", "label": "Touchpoints" },
+    "extra":  { "color": "#445566", "label": "Extra" }
+  },
+  "nodes": [
+    {
+      "id": "mosses",
+      "label": "MOSSES \u00d7 FRIDAY",
+      "meta": "CO-PILOT \u00b7 Commander",
+      "layer": "center",
+      "size": 28,
+      "color": "#f57c00",
+      "secondaryColor": "#4ec6c6"
+    },
+    {
+      "id": "jarvis",
+      "label": "J.A.R.V.I.S.",
+      "meta": "Codex CLI \u00b7 GPT-5.5",
+      "layer": "agent",
+      "size": 16,
+      "color": "#f57c00"
+    },
+    {
+      "id": "edith",
+      "label": "E.D.I.T.H.",
+      "meta": "Antigravity \u00b7 Gemini 3.5",
+      "layer": "agent",
+      "size": 16,
+      "color": "#f57c00"
+    },
+    {
+      "id": "barft",
+      "label": "B.A.R.F.T.",
+      "meta": "NotebookLM \u00b7 Knowledge",
+      "layer": "agent",
+      "size": 16,
+      "color": "#f57c00"
+    },
+    {
+      "id": "karen",
+      "label": "K.A.R.E.N.",
+      "meta": "OpenCode \u00b7 Multi-model",
+      "layer": "agent",
+      "size": 16,
+      "color": "#f57c00"
+    },
+    {
+      "id": "jocasta",
+      "label": "J.O.C.A.S.T.A.",
+      "meta": "Jules \u00b7 Async Agent",
+      "layer": "agent",
+      "size": 16,
+      "color": "#f57c00"
+    },
+    {
+      "id": "tadashi",
+      "label": "T.A.D.A.S.H.I.",
+      "meta": "Aider \u00b7 Git Pair",
+      "layer": "agent",
+      "size": 16,
+      "color": "#f57c00"
+    },
+    {
+      "id": "homer",
+      "label": "H.O.M.E.R.",
+      "meta": "Perplexity \u00b7 Web Search",
+      "layer": "agent",
+      "size": 16,
+      "color": "#ab47bc"
+    },
+    {
+      "id": "veronica",
+      "label": "V.E.R.O.N.I.C.A.",
+      "meta": "gws CLI \u00b7 Workspace",
+      "layer": "agent",
+      "size": 16,
+      "color": "#64b5f6"
+    },
+    {
+      "id": "drive-mcp",
+      "label": "Google Drive MCP",
+      "meta": "Drive Access",
+      "layer": "mcp",
+      "size": 10,
+      "color": "#00ffd1"
+    },
+    {
+      "id": "n8n-mcp",
+      "label": "n8n MCP",
+      "meta": "Control Plane",
+      "layer": "mcp",
+      "size": 10,
+      "color": "#00ffd1"
+    },
+    {
+      "id": "cf-mcp",
+      "label": "Cloudflare MCP",
+      "meta": "2 accounts",
+      "layer": "mcp",
+      "size": 10,
+      "color": "#00ffd1"
+    },
+    {
+      "id": "ns-mcp",
+      "label": "Notion / Slack",
+      "meta": "Notifications",
+      "layer": "mcp",
+      "size": 10,
+      "color": "#00ffd1"
+    },
+    {
+      "id": "sb-mcp",
+      "label": "Supabase MCP",
+      "meta": "DB Access",
+      "layer": "mcp",
+      "size": 10,
+      "color": "#00ffd1"
+    },
+    {
+      "id": "local-mcp",
+      "label": "friday / Win / FS",
+      "meta": "62+ tools",
+      "layer": "mcp",
+      "size": 10,
+      "color": "#00ffd1"
+    },
+    {
+      "id": "n8n-cloud",
+      "label": "n8n Cloud",
+      "meta": "73 workflows",
+      "layer": "infra",
+      "size": 12,
+      "color": "#4ec6c6"
+    },
+    {
+      "id": "cf-workers",
+      "label": "CF Workers",
+      "meta": "21 deployed",
+      "layer": "infra",
+      "size": 12,
+      "color": "#4ec6c6"
+    },
+    {
+      "id": "d1",
+      "label": "D1 friclawd-db",
+      "meta": "34 tables",
+      "layer": "infra",
+      "size": 12,
+      "color": "#4ec6c6"
+    },
+    {
+      "id": "r2",
+      "label": "R2 mosses-vault",
+      "meta": "APAC",
+      "layer": "infra",
+      "size": 12,
+      "color": "#4ec6c6"
+    },
+    {
+      "id": "brain-api",
+      "label": "Brain API v2.1",
+      "meta": "13 endpoints",
+      "layer": "infra",
+      "size": 12,
+      "color": "#4ec6c6"
+    },
+    {
+      "id": "vectorize",
+      "label": "Vectorize",
+      "meta": "768d semantic",
+      "layer": "infra",
+      "size": 12,
+      "color": "#4ec6c6"
+    },
+    {
+      "id": "supabase",
+      "label": "Supabase CRM",
+      "meta": "Postgres 17",
+      "layer": "infra",
+      "size": 12,
+      "color": "#4ec6c6"
+    },
+    {
+      "id": "neon",
+      "label": "Neon Postgres",
+      "meta": "Singapore",
+      "layer": "infra",
+      "size": 12,
+      "color": "#4ec6c6"
+    },
+    {
+      "id": "github",
+      "label": "GitHub bowbozaa",
+      "meta": "26 repos",
+      "layer": "touch",
+      "size": 11,
+      "color": "#00ffd1"
+    },
+    {
+      "id": "sriwichai",
+      "label": "SRIWICHAI YT",
+      "meta": "daily 10AM",
+      "layer": "touch",
+      "size": 11,
+      "color": "#00ffd1"
+    },
+    {
+      "id": "render",
+      "label": "Render audio",
+      "meta": "Audio Pipeline",
+      "layer": "touch",
+      "size": 11,
+      "color": "#00ffd1"
+    },
+    {
+      "id": "sabi-line",
+      "label": "@sabi.bra",
+      "meta": "295 followers",
+      "layer": "touch",
+      "size": 11,
+      "color": "#00ffd1",
+      "warning": true
+    },
+    {
+      "id": "lovable",
+      "label": "Lovable",
+      "meta": "Sabi Shop",
+      "layer": "touch",
+      "size": 11,
+      "color": "#00ffd1"
+    },
+    {
+      "id": "friclawd-line",
+      "label": "@382ssdql",
+      "meta": "FRICLAWD AI",
+      "layer": "touch",
+      "size": 11,
+      "color": "#00ffd1",
+      "warning": true
+    },
+    {
+      "id": "bkk3099",
+      "label": "Bangkok 3099",
+      "meta": "Content Pipeline",
+      "layer": "touch",
+      "size": 11,
+      "color": "#00ffd1"
+    },
+    {
+      "id": "marketing",
+      "label": "Marketing 30",
+      "meta": "30 LINE accounts",
+      "layer": "touch",
+      "size": 11,
+      "color": "#00ffd1"
+    },
+    {
+      "id": "gcp",
+      "label": "GCP rock-data",
+      "meta": "Google Cloud",
+      "layer": "extra",
+      "size": 8,
+      "color": "#445566"
+    },
+    {
+      "id": "mcp-bank-repo",
+      "label": "MCP-Server-AI-BANK",
+      "meta": "Repository",
+      "layer": "extra",
+      "size": 8,
+      "color": "#445566"
+    },
+    {
+      "id": "tailscale",
+      "label": "Tailscale VPN",
+      "meta": "3 machines",
+      "layer": "extra",
+      "size": 8,
+      "color": "#445566"
+    },
+    {
+      "id": "friday-chat",
+      "label": "FRIDAY Chat D1",
+      "meta": "Chat Storage",
+      "layer": "extra",
+      "size": 8,
+      "color": "#445566"
+    },
+    {
+      "id": "friday-vault",
+      "label": "FRIDAY Vault D1",
+      "meta": "Secure Storage",
+      "layer": "extra",
+      "size": 8,
+      "color": "#445566"
+    },
+    {
+      "id": "lotto-oracle",
+      "label": "Lotto Oracle",
+      "meta": "Predictions",
+      "layer": "extra",
+      "size": 8,
+      "color": "#445566"
+    },
+    {
+      "id": "openai",
+      "label": "OpenAI Platform",
+      "meta": "GPT API",
+      "layer": "extra",
+      "size": 8,
+      "color": "#64b5f6"
+    },
+    {
+      "id": "gemini-api",
+      "label": "Gemini API",
+      "meta": "Google AI",
+      "layer": "extra",
+      "size": 8,
+      "color": "#64b5f6"
+    },
+    {
+      "id": "opal-app",
+      "label": "FRIDAY Assistant",
+      "meta": "Opal",
+      "layer": "extra",
+      "size": 8,
+      "color": "#64b5f6"
+    }
+  ],
+  "edges": [
+    { "from": "mosses", "to": "jarvis" },
+    { "from": "mosses", "to": "edith" },
+    { "from": "mosses", "to": "barft" },
+    { "from": "mosses", "to": "karen" },
+    { "from": "mosses", "to": "jocasta" },
+    { "from": "mosses", "to": "tadashi" },
+    { "from": "mosses", "to": "homer" },
+    { "from": "mosses", "to": "veronica" },
+    { "from": "jarvis", "to": "github" },
+    { "from": "jarvis", "to": "openai" },
+    { "from": "edith", "to": "gemini-api" },
+    { "from": "edith", "to": "cf-workers" },
+    { "from": "jocasta", "to": "github" },
+    { "from": "karen", "to": "github" },
+    { "from": "tadashi", "to": "github" },
+    { "from": "barft", "to": "drive-mcp" },
+    { "from": "barft", "to": "brain-api" },
+    { "from": "homer", "to": "brain-api" },
+    { "from": "veronica", "to": "drive-mcp" },
+    { "from": "mosses", "to": "cf-workers" },
+    { "from": "mosses", "to": "github" },
+    { "from": "mosses", "to": "tailscale" },
+    { "from": "mosses", "to": "n8n-cloud" },
+    { "from": "mosses", "to": "brain-api" },
+    { "from": "mosses", "to": "cf-mcp" },
+    { "from": "cf-mcp", "to": "cf-workers" },
+    { "from": "cf-mcp", "to": "d1" },
+    { "from": "cf-mcp", "to": "r2" },
+    { "from": "cf-mcp", "to": "vectorize" },
+    { "from": "n8n-cloud", "to": "n8n-mcp" },
+    { "from": "n8n-cloud", "to": "sriwichai" },
+    { "from": "n8n-cloud", "to": "marketing" },
+    { "from": "cf-workers", "to": "friday-chat" },
+    { "from": "cf-workers", "to": "friday-vault" },
+    { "from": "cf-workers", "to": "brain-api" },
+    { "from": "cf-workers", "to": "lotto-oracle" },
+    { "from": "brain-api", "to": "d1" },
+    { "from": "brain-api", "to": "vectorize" },
+    { "from": "sb-mcp", "to": "supabase" },
+    { "from": "supabase", "to": "lovable" },
+    { "from": "tailscale", "to": "local-mcp" },
+    { "from": "github", "to": "mcp-bank-repo" },
+    { "from": "drive-mcp", "to": "opal-app" },
+    { "from": "opal-app", "to": "gemini-api" },
+    { "from": "openai", "to": "jarvis" },
+    { "from": "bkk3099", "to": "n8n-cloud" }
+  ]
+}
